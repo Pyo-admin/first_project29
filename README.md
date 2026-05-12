@@ -1,1 +1,1 @@
-# GitHub 첫 프로젝트
+# Rookies 커리큘럼 참고 자료
