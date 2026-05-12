@@ -1,0 +1,13 @@
+Metasploitable (192.168.10.20)
+msfadmin / msfadmin
+
+Kali (192.168.10.10)
+kali / kali
+
+bee (192.168.247.128)
+http://192.168.247.128/gm/
+bee / bug
+
+NIDS (192.168.10.40)
+pyo-admin / 1234
+

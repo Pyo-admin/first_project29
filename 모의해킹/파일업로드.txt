@@ -1,0 +1,7 @@
+https://lab.eqst.co.kr:8085/exam31/lib/file/faq/testest.php
+
+https://lab.eqst.co.kr:8085/exam31/lib/file/faq/php_lms_webshell.php
+
+https://lab.eqst.co.kr:8440/data/files/qna/20260227/f24ab893-c69c-48c4-a330-b876fa67ac4d.jsp
+
+https://lab.eqst.co.kr:8441/data/files/qna/20260227/528e1a7a-18c7-45d5-b3f9-2661bd3f75d0.jspx?cmd=cat%20webapps/new_board/TO_DO.txt

